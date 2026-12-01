@@ -336,6 +336,11 @@ landscape:
               We are 30 people focused entirely on one problem.
               Building the data infrastructure for Physical AI — 3D production, simulation, physics, and ML, all under one roof.
           - item:
+            name: PRODx
+            homepage_url: https://prodx.tech/
+            logo: prodx.svg
+            description: PRODx provides a network of highly qualified contract machining partners across the United States, specializing in meeting urgent production demands for machined parts and components for global OEM buyers.
+          - item:
             name: PTC Inc.
             homepage_url: https://ptc.com/
             logo: ptc_inc.svg
