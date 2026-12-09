@@ -48,10 +48,10 @@ landscape:
               linkedin_url: https://www.linkedin.com/company/nvidia
           - item:
             name: The Walt Disney Studios
-            homepage_url: https://disney.com/
+            homepage_url: https://waltdisneystudios.com/
             logo: the_walt_disney_studios.svg
             description: (Disney) - Disney Parks Talent Casting is the Entertainment Casting group within Walt Disney Parks & Resorts. Many are surprised to learn that Disney is one of the largest live entertainment companies in the world. We produce thousands of special events around the world and entertain millions of Guests every year in our Theme Parks & Resorts. With such a huge scope of entertainment, there are countless ways to share your talent with our Disney Guests. From professional musical theater actors looking for their next adventure, to aspiring performers looking for a place to hone their talent and learn the business. We have a spot for just about everyone.
-            crunchbase: https://www.crunchbase.com/organization/walt-disney-internet-group
+            crunchbase: https://www.crunchbase.com/organization/walt-disney-studios
             twitter: https://twitter.com/Disney
             extra:
               linkedin_url: https://www.linkedin.com/company/disney-consumer-products-india
