@@ -269,12 +269,6 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/intel-corporation
           - item:
-            name: intrinsic
-            homepage_url: https://www.intrinsic.ai/
-            logo: intrinsic.svg
-            description: Intrinsic is developing an intelligent robotics platform aimed at simplifying the programming and utilization of robots, thereby enabling a broader range of businesses, entrepreneurs, and developers to harness the benefits of automation.
-            crunchbase: https://www.crunchbase.com/organization/intrinsic-97a0
-          - item:
             name: Lightwheel Limited
             homepage_url: https://lightwheel.ai/
             logo: lightwheel_limited.svg
