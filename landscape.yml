@@ -231,15 +231,6 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/hexagon-ab
           - item:
-            name: Hon Hai Precision Industry Co., Ltd.
-            homepage_url: https://foxconn.com/
-            logo: hon_hai_precision_industry_co_ltd.svg
-            description: Hon Hai Precision Industry Co., Ltd.,
-            crunchbase: https://www.crunchbase.com/organization/foxconn-technology-group
-            twitter: https://twitter.com/FoxconnSlave
-            extra:
-              linkedin_url: https://www.linkedin.com/company/hon-hai-precision
-          - item:
             name: Huawei Technologies Co., Ltd
             homepage_url: https://huawei.com/
             logo: huawei_technologies_co_ltd.svg
@@ -436,15 +427,6 @@ landscape:
             twitter: https://twitter.com/Synopsys
             extra:
               linkedin_url: https://www.linkedin.com/company/synopsys
-          - item:
-            name: Tech Soft 3D Inc
-            homepage_url: https://techsoft3d.com/
-            logo: tech_soft_3d_inc.svg
-            description: Tech Soft 3D makes developer tools that you can rely on. Build for tomorrow, today.
-            crunchbase: https://www.crunchbase.com/organization/tech-soft-3d
-            twitter: https://twitter.com/TechSoft3D
-            extra:
-              linkedin_url: https://www.linkedin.com/company/tech-soft-3d
           - item:
             name: The Coca-Cola Company
             homepage_url: https://coca-colacompany.com/
